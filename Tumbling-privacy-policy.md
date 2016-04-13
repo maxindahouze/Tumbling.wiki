@@ -1,5 +1,3 @@
-# Tumbling Privacy Statement 
-
 Last updated: April 2016
 
 ## Collection and Use of Information
