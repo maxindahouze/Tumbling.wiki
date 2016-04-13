@@ -4,10 +4,14 @@ Last updated: April 2016
 
 ### Non-personal data
 
-Personal Information. The Apps do not collect or transmit to Microsoft personal information (e.g., name, email address, home or work address, telephone number) or other information intended to identify, contact, or target advertising to you.
-App Use and Performance Information. The Apps may, in some instances, collect data points about the use and performance of an App (e.g., how often it is opened, App functions used, errors encountered), which may be analyzed in aggregate for purposes of improving the quality, security, and integrity of this and other Microsoft apps, products, or services. This information is not used to identify, contact, or target advertising to you.
-Location Information. Some Apps may, with your consent, use your device location to provide App functionality (e.g., a weather app using device location to display current weather conditions). If applicable, your location may be temporarily stored on your device, but it is not transmitted to Microsoft and is not used to identify, contact, or target advertising to you.
-Third-party Website and Service Information. The Apps may collect data from websites or services and temporarily store such data on your device to provide App functions. This data is not transmitted to Microsoft.
+For purposes of this Privacy Policy, “non-personal data” means information that does not directly identify you.
+Tumbling  may use tools or third party analytical software to automatically collect and use certain non-personal data that does not directly enable Tumbling to identify you. The types of non-personal data Tumbling may collect and use include, but are not limited to: device properties, including, but not limited to IP address, Media Access Control (“MAC”) address and unique device identifier or other persistent or non-persistent device identifier (“Device ID”), device software platform and firmware.
+
+Application usage information is tracked using Google Analytics, in accordance with their privacy policy, to allow us to determine which features are most popular, how they are being used, and how we can improve the applications. For more details on Google Analytics please follow this link: http://www.google.com/analytics/learn/privacy.html.
+
+### Personal Information
+
+Tumbling does not collect or share any personal information. All your personal information is only used to directly send to Tumblr server for certification.
 
 ## Your Choices
 
